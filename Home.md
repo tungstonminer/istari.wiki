@@ -16,7 +16,7 @@ Since this mod is largely based around the LotR Mod, and Thaumcraft 4, the follo
 * [Thaumcraft 4 Wiki](https://thaumcraft-4.fandom.com/wiki/Thaumcraft_4_Wiki)
 * [Lord of the Rings Minecraft Mod Wiki](https://lotrminecraftmod.fandom.com/wiki/The_Lord_of_the_Rings_Minecraft_Mod_Wiki)
 
-### Join the Official Server
+### Join the Server
 
 To join the official Istari server, open an issue on this repo and request to be added to the whitelist.  Among other things, you will be
 asked to provide your own paraphrased version of the server rules:
