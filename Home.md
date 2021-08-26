@@ -1,24 +1,22 @@
-### ISTARI
-
 The Istari ModPack combines the magical word of Lord of the Rings with the magical machines of Thaumcraft to place you
 in the role of a young wizard just starting out on your first journeys in Middle Earth.  Explore the many exotic and
 dangerous locations of Middle Earth while you learn your craft and become an ever more powerful mage. Trade with the
 people you meet for food and equipment, but watch out for orcs, trolls, and even worse!
 
-### INSTALLATION
+### Installation
 
 You have two options for playing this modpack.  The first—and by far the easiest—is to use the [CurseForge launcher](https://download.curseforge.com/).  Once you've downloaded it, select the big "Minecraft" button, and then click into the "Search for modpacks" box at the top.  Search for "Istari" by TungstonMiner, and click the orange "Install" button next to it.  You'll be up and running in no time.
 
 The second option is to [download this repository](https://github.com/tungstonminer/istari/archive/refs/heads/master.zip) and set up a profile in your favorite Minecraft launcher (e.g., the default Minecraft game).  There are plenty of sites with detailed instructions out there for you to follow.  Just note that this modpack includes the correct Minecraft Forge installer already, so don't download the newest copy or you will run into problems.
 
-### HELPFUL LINKS
+### Helpful Links
 
 Since this mod is largely based around the LotR Mod, and Thaumcraft 4, the following wikis will be extremely helpful:
 
 * [Thaumcraft 4 Wiki](https://thaumcraft-4.fandom.com/wiki/Thaumcraft_4_Wiki)
 * [Lord of the Rings Minecraft Mod Wiki](https://lotrminecraftmod.fandom.com/wiki/The_Lord_of_the_Rings_Minecraft_Mod_Wiki)
 
-### JOINING OUR SERVER
+### Join the Official Server
 
 To join the official Istari server, open an issue on this repo and request to be added to the whitelist.  Among other things, you will be
 asked to provide your own paraphrased version of the server rules:
@@ -30,7 +28,7 @@ asked to provide your own paraphrased version of the server rules:
 An admin will add you to the whitelist, and close your issue after welcoming you to the server and giving you all the information you'll need to connect.  You're also strongly encouraged to join our [Discord
 channel](https://discord.gg/fTJ2UMTMjH) to chat with other players, see announcements about the server, etc.
 
-### MOD LIST
+### Mod List
 
 The following primary mods are included in this modpack:
 
