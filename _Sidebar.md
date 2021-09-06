@@ -4,6 +4,8 @@
 
 * [Getting Started](Getting-Started)
 * [Compatibility](Compatibility)
+* [Travelling](Travelling)
+* [Finding Resources](Finding-Resources)
 
 ### About
 
