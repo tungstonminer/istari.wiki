@@ -8,3 +8,5 @@ things, you will be asked to provide your own paraphrased version of the server 
 An admin will add you to the whitelist, and close your issue after welcoming you to the server and giving you all the
 information you'll need to connect.  You're also strongly encouraged to join our [Discord
 channel](https://discord.gg/fTJ2UMTMjH) to chat with other players, see announcements about the server, etc.
+
+[Apply Here](https://github.com/tungstonminer/istari/issues/new?assignees=GnarlyOldGuy&labels=&template=server-access-request.md&title=Server+Access+Request)
