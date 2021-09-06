@@ -1,1 +1,1 @@
-Join the official Istari server by [clicking here](https://github.com/tungstonminer/istari/issues/new?assignees=GnarlyOldGuy&labels=&template=server-access-request.md&title=Server+Access+Request)!
+[Apply here](https://github.com/tungstonminer/istari/issues/new?assignees=GnarlyOldGuy&labels=&template=server-access-request.md&title=Server+Access+Request) to join the official Istari server!
