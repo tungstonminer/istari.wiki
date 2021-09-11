@@ -4,6 +4,8 @@ Middle Earth provides all the standard vanilla ores in approximately the same lo
 
 Vanilla diamonds and emeralds do *not* appear in Middle Earth.  Instead, you will find native variants of both stones.  The modpack has taken steps to ensure that these variants can be used in all the usual ways (despite what it says on the LotR wiki), so there is no need to seek out their vanilla versions.  Check the LotR Ores page on details of how to find the native variants.
 
+Redstone Ore also does not appear in Middle Earth, but one can obtain redstone dust by grinding up [rubies](https://lotrminecraftmod.fandom.com/wiki/Ruby) using a [Millstone](https://lotrminecraftmod.fandom.com/wiki/Millstone).
+
 For particularly rare ores, you may find it easier to trade for them with [travelling traders](https://lotrminecraftmod.fandom.com/wiki/Travelling_Traders) who drop in from time to time.  May of them will buy and sell rare ores and gemstones.
 
 
@@ -39,4 +41,4 @@ Each of the materials ordinarily found in The Nether can either be found in Midd
 
 ### The End Materials
 
-In this version of Minecraft (1.7.10), the only significant resource to be found in The End are Ender Pearls and End Stone.  In Istari, Ender Pearls can be created by infusing ordinary pearls with Edhelvir or Gulduril on an Infusion Alter.  End Stone can be created by crafting an Ender Pearl with ordinary stone.
+In this version of Minecraft (1.7.10), the only significant resource to be found in The End are Ender Pearls and End Stone.  In Istari, Ender Pearls can be created using an Infusion Alter... once you've learned how to make one!.  End Stone can be created by crafting an Ender Pearl with ordinary stone.
