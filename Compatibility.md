@@ -5,6 +5,8 @@ There are a few changes built into the modpack to allow its various component mo
 
 Many items either have non-standard recipes, or additional recipes to work around conflicts between mods.  This modpack includes *Not Enough Items* (NEI) so you can look up recipes in-game at any time.  Just be aware that items you haven't yet researched via Thaumcraft will not *seem* to have recipes in NEI until you discover them.
 
+There are also some recipes which have changed from what is displayed in the Thaumonomicon.  In particular, any recipe which requires vanilla diamonds or ender pearls will be different.  These recipes are *correct* in NEI, even though they are *wrong* in the in-game book.
+
 
 ### Food & Hunger
 
