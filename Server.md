@@ -1,4 +1,4 @@
-To join the official Istari server, open an issue on this repo and request to be added to the whitelist.  Among other
+To join the official Istari server, follow [these installation instructions](Installation), open an issue on this repo and request to be added to the whitelist.  Among other
 things, you will be asked to provide your own paraphrased version of the server rules:
 
 1. No PVP with neutral players or members of allied factions.
