@@ -6,6 +6,7 @@ The following primary mods are included in this modpack:
 There are also a number of extensions to the core mods included as well:
 
 * [Automagy](https://www.curseforge.com/minecraft/mc-mods/automagy)
+* [Gadomancy](https://www.curseforge.com/minecraft/mc-mods/gadomancy)
 * [Middle Earth Thaumaturgy](https://www.curseforge.com/minecraft/mc-mods/middle-earth-thaumaturgy)
 * [Thaumcraft Localization Optimizer](https://www.curseforge.com/minecraft/mc-mods/thaumcraft-localization-optimizer)
 * [Thaumic Explorations](https://www.curseforge.com/minecraft/mc-mods/thaumic-exploration)
