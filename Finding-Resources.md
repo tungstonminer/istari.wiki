@@ -37,8 +37,16 @@ Each of the materials ordinarily found in The Nether can either be found in Midd
 * blaze rod: can be assembled by crafting an obsidian rod with blaze powder
 * wither skull: can be made by infusing an ordinary skull at an Infusion Altar
 * ghast tear: can be made by transmuting a mithril nugget using alchemy
+* nether shard: can be made by alchemy from durnor
 
 
 ### The End Materials
+
+Each of the materials ordinarily found in The Nether can either be found in Middle Earth or can be *made* from materials found in Middle Earth:
+
+* ender pearl: can be made by infusing pearls with gulduril at the Infusion Alter
+* end stone: can be made by crafting stone with ender pearls
+* end shards: can be made by alchemy from gulduril
+
 
 In this version of Minecraft (1.7.10), the only significant resource to be found in The End are Ender Pearls and End Stone.  In Istari, Ender Pearls can be created using an Infusion Alter... once you've learned how to make one!.  End Stone can be created by crafting an Ender Pearl with ordinary stone.
