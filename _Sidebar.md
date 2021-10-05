@@ -2,10 +2,11 @@
 
 ### In the game
 
+* [Etiquette](Etiquette)
 * [Getting Started](Getting-Started)
-* [Compatibility](Compatibility)
-* [Travelling](Travelling)
 * [Finding Resources](Finding-Resources)
+* [Compatibility](Compatibility)
+* [Traveling](Traveling)
 
 ### About
 
