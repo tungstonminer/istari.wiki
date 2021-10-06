@@ -32,6 +32,7 @@ The magical Silverwood trees are rare, and only found in the Gondorian province 
 Each of the materials ordinarily found in The Nether can either be found in Middle Earth or can be *made* from materials found in Middle Earth:
 
 * netherrack: can be smelted from Cargon stone found in the Red Mountains to the far east
+* netherwart: can be made by alchemy from red mushrooms
 * quartz block: can be made by alchemy from salt blocks
 * blaze powder: can be harvested from the Cinderpearl plant found in the deserts of the south
 * blaze rod: can be assembled by crafting an obsidian rod with blaze powder
